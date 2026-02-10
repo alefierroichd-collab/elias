@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💕 VALENTINE'S DAY 💕</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .particle {
+            --end-x: 0px;
+            --end-y: -100px;
+        }
+        
+        @keyframes particleFloat {
+            0% {
+                opacity: 1;
+                transform: translate(0, 0) scale(1) rotate(0deg);
+            }
+            100% {
+                opacity: 0;
+                transform: translate(var(--end-x), var(--end-y)) scale(1.5) rotate(360deg);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Pantalla de inicio con lluvia de corazones -->
+    <div id="heartRain" class="screen active">
+        <div class="title-container">
+            <h1 class="pixel-title">💕 VALENTINE'S DAY 💕</h1>
+            <p class="pixel-subtitle">Presiona cualquier tecla para comenzar...</p>
+        </div>
+        <canvas id="heartCanvas" width="595" height="953"></canvas>
+    </div>
+
+    <!-- Animación del yorkie corriendo -->
+    <div id="yorkieScene" class="screen">
+        <div class="game-container">
+            <div class="yorkie-wrapper">
+                <div class="yorkie" id="yorkie">
+                    <div class="ear left"></div>
+                    <div class="ear right"></div>
+                    <div class="ear left"></div>
+                    <div class="ear right"></div>
+                    <div class="nose"></div>
+                    <div class="leg front-left"></div>
+                    <div class="leg front-right"></div>
+                    <div class="leg front-left"></div>
+                    <div class="leg front-right"></div>
+                    <div class="tail"></div>
+                </div>
+                <div class="ground"></div>
+                <div class="clouds">
+                    <div class="cloud cloud1"></div>
+                    <div class="cloud cloud2"></div>
+                    <div class="cloud cloud3"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pantalla de pregunta -->
+    <div id="questionScreen" class="screen">
+        <div class="question-container">
+            <div class="question-box">
+                <h2 class="question-text">Amor, ¿Quieres ser mi Valentine?</h2>
+                <div class="buttons-container">
+                    <button id="yesBtn" class="game-btn yes-btn">SÍ</button>
+                    <button id="noBtn" class="game-btn no-btn">NO</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pantalla de respuesta positiva -->
+    <div id="successScreen" class="screen">
+        <div class="success-container">
+            <div class="success--box">
+                <h2 class="success-title">¡Ya sabía que aceptarías! 💕</h2>
+                <p class="success-message">Eres el amor de mi vida, el primer San Valentín juntos.</p>
+                <p class="success-message">¡Te amo muchísimo! 💖</p>
+                <div class="hearts-celebration">
+                    <span class="heart-emoji">💕</span>
+                    <span class="heart-emoji">💖</span>
+                    <span class="heart-emoji">💗</span>
+                    <span class="heart-emoji">💝</span>
+                    <span class="heart-emoji">💞</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    </!->
+
+</html>
